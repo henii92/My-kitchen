@@ -1,11 +1,13 @@
+
 {
   "name": "My Kitchen",
   "short_name": "My Kitchen",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f7f5ef",
-  "theme_color": "#243b32",
-  "description": "Personal cooking and pantry manager",
+  "background_color": "#0B0B0B",
+  "theme_color": "#111111",
+  "description": "Personal cooking, recipe and pantry manager",
   "icons": [
     {
       "src": "./assets/icon-192.png",
